@@ -1,0 +1,4 @@
+watchdog
+psutil
+pytest
+pytest-html
